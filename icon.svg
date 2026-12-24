@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="고수동굴 현장 노트 아이콘">
+  <rect width="512" height="512" rx="116" fill="#594a43"/>
+  <path d="M86 424 V306 A170 196 0 0 1 426 306 V424 Z" fill="#faf7f4"/>
+  <path d="M184 424 V310 A72 74 0 0 1 328 310 V424 Z" fill="#594a43"/>
+  <polygon points="222,248 244,248 233,286" fill="#faf7f4"/>
+  <polygon points="266,248 288,248 277,276" fill="#faf7f4"/>
+  <circle cx="256" cy="350" r="20" fill="#e2bd86"/>
+  <circle cx="256" cy="350" r="10" fill="#f3dcb2"/>
+</svg>
