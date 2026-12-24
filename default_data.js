@@ -1219,7 +1219,7 @@ window.GOSU_DEFAULT_DATA = {
    "confirmed": "2026-12-05",
    "status": "초안",
    "check": "현장 확인",
-   "checkNote": "월 점검 기록"
+   "checkNote": "AED 3곳 위치·월 점검 기록"
   },
   {
    "no": 85,
@@ -1457,7 +1457,7 @@ window.GOSU_DEFAULT_DATA = {
   {
    "no": 2,
    "group": "관람 수칙",
-   "title": "소요시간 약 40분",
+   "title": "소요시간 40~50분",
    "ko": "걸음에 따라 보통 40~50분 정도 걸리고, 성수기에는 조금 더 걸릴 수 있습니다. 천천히 둘러보시면 좋겠습니다.",
    "en": "Depending on your pace, the tour usually takes about 40 to 50 minutes, and may take longer during peak season. Please take your time and enjoy the cave."
   },
@@ -1466,7 +1466,7 @@ window.GOSU_DEFAULT_DATA = {
    "group": "관람 수칙",
    "title": "사진 촬영 O / 플래시 X",
    "ko": "사진은 동굴 안 어디서나 자유롭게 찍으셔도 됩니다. 급경사·계단에서는 안전을 위해 잠시 멈춰서 찍어 주시고, 동굴 생물과 다른 관람객의 안전을 위해 플래시는 꼭 꺼 주세요.",
-   "en": "Photos are welcome, but please turn off your flash to protect the cave ecosystem and for everyone's safety."
+   "en": "Photos are welcome, but please turn off your flash to protect the cave ecosystem and for everyone's safety. Please pause before taking photos on steep slopes or stairs."
   },
   {
    "no": 4,
@@ -1726,7 +1726,7 @@ window.GOSU_DEFAULT_DATA = {
    "name": "붉은박쥐(황금박쥐)",
    "en": "",
    "summary": "천연기념물 제452호이자 멸종위기 야생생물 1급입니다.",
-   "feature": "1년에 약 222일을 잠니다.",
+   "feature": "1년에 약 222일을 잡니다.",
    "tip": "박쥐가 쉬는 곳이므로 소리와 빛을 줄여 주십시오.",
    "image": "",
    "source": "Ⅵ-5-3, Ⅵ-5-4"
@@ -1803,7 +1803,7 @@ window.GOSU_DEFAULT_DATA = {
    "name": "담흑물결자나방",
    "en": "",
    "summary": "습한 곳을 좋아하며 고수동굴에서 가장 흔한 나방입니다.",
-   "feature": "4~5월에 동굴을 나갔다가 6월에 다시 들어옵니다. 설탕이나 맥주로 유인할 수 있습니다.",
+   "feature": "4~5월에 동굴을 나갔다가 6월에 다시 들어옵니다. 학술 조사 시 설탕이나 맥주로 유인하기도 합니다.",
    "tip": "동굴 안 습한 곳에서 관찰됩니다.",
    "image": "",
    "source": "Ⅵ-5-3"
@@ -1956,7 +1956,7 @@ window.GOSU_DEFAULT_DATA = {
    "no": 7,
    "time": "마감 후",
    "title": "닫기",
-   "detail": "마지막 관람객이 나가면 출구 문을 잠그고, 옥외화장실·장애인 화장실 불을 끄고 잠급니다. 일일 장갑 재고 현황을 작성해 보고합니다(선입선출, 성인용 최소 10만 장 유지)",
+   "detail": "마지막 관람객이 나가면 출구 문을 잠그고, 옥외화장실·장애인 화장실 불을 끄고 잠급니다. 일일 장갑 재고 현황을 작성해 보고합니다(선입선출, 성인용 최소 10만 장 유지 — 현장 확인 필요)",
    "ref": "Ⅲ-2-3"
   }
  ],
@@ -2003,7 +2003,7 @@ window.GOSU_DEFAULT_DATA = {
   },
   {
    "title": "AED 위치 3곳",
-   "text": "방문객센터 1층 검표소 앞 / 동굴 안 삼거리 / 동굴 안 천년의 사랑",
+   "text": "검표소 앞 · 삼거리 · 천년의 사랑 (현장 확인 필요)",
    "ref": "Ⅲ-6"
   },
   {
