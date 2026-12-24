@@ -32,5 +32,8 @@ window.GOSU_CONFIG = {
   FLOW: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQoH8xtiLo9DqLGM9br53_-xGCyKUHINre-eiLuvrbxwE1eNU33VtIllxBPvX0T-4i58iw_iA_RdYVx/pub?gid=1740888990&single=true&output=csv",
 
   // 5) 공지 탭 → CSV 주소 (비어 있으면 상단 공지 배너가 숨겨집니다)
-  NOTICE: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQoH8xtiLo9DqLGM9br53_-xGCyKUHINre-eiLuvrbxwE1eNU33VtIllxBPvX0T-4i58iw_iA_RdYVx/pub?gid=1547331841&single=true&output=csv"
+  NOTICE: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQoH8xtiLo9DqLGM9br53_-xGCyKUHINre-eiLuvrbxwE1eNU33VtIllxBPvX0T-4i58iw_iA_RdYVx/pub?gid=1547331841&single=true&output=csv",
+
+  // 6) 리뷰 탭 → CSV 주소 (익명 리뷰 모음 — 번호·리뷰내용만)
+  REVIEW: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQoH8xtiLo9DqLGM9br53_-xGCyKUHINre-eiLuvrbxwE1eNU33VtIllxBPvX0T-4i58iw_iA_RdYVx/pub?gid=1266433015&single=true&output=csv"
 };

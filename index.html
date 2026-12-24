@@ -309,6 +309,17 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
 .safety-zone .rule-card p{color:#4c3520}
 .app-footer{margin:26px 0 6px;text-align:center;font-size:10.5px;line-height:1.6;color:#8a7c74;padding-bottom:6px}
 
+/* ---------- reviews ---------- */
+.review-list{display:flex;flex-direction:column;gap:9px}
+.review-card{display:flex;align-items:flex-start;gap:11px;background:var(--paper);border:1px solid var(--line);border-left:3px solid #cdb79f;border-radius:14px;padding:12px 14px 12px 12px;box-shadow:0 1px 2px rgba(63,51,46,.04)}
+.review-no{flex:none;min-width:34px;height:24px;padding:0 6px;border-radius:7px;background:var(--accent-soft);color:var(--brown);font-size:11px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;margin-top:2px}
+.review-text{margin:0;font-size:14.8px;line-height:1.72;color:var(--ink);overflow-wrap:anywhere;white-space:pre-line}
+.review-card.placeholder{border-left-color:var(--line);background:#fcfaf8}
+.review-card.placeholder .review-no{background:#f1ece7;color:#8a7c74}
+.review-card.placeholder .review-text{color:#8a7c74;font-size:13.6px}
+.review-more-wrap{display:flex;justify-content:center;margin:14px 0 4px}
+.review-more{min-width:190px;min-height:44px;font-size:13px;border-radius:999px}
+
 /* ---------- bottom tabbar (mobile) ---------- */
 .bottom-tabs{
   position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;gap:4px;
@@ -403,6 +414,10 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
         하루의 흐름
       </button>
+      <button class="top-tab" type="button" role="tab" data-tab="review" aria-selected="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M9.5 8.5h2.5v2.5c0 1.2-.8 2-2.2 2.3"/><path d="M14.5 8.5H17v2.5c0 1.2-.8 2-2.2 2.3"/></svg>
+        리뷰
+      </button>
     </nav>
   </div>
 </header>
@@ -495,6 +510,25 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
     <div class="rules-list" id="rulesList"></div>
   </section>
 
+  <!-- REVIEWS -->
+  <section class="panel" id="panel-review" role="tabpanel" aria-label="관람객 리뷰" hidden>
+    <div class="panel-head">
+      <div>
+        <h2>관람객 리뷰</h2>
+        <p class="panel-sub">작성자·날짜 등 개인정보를 제외한 2026년 관람객 리뷰 모음입니다.</p>
+      </div>
+      <div class="result-count" id="reviewCount">전체 374건</div>
+    </div>
+    <div class="search-wrap">
+      <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+      <input class="search-input" id="reviewSearch" type="search" inputmode="search" autocomplete="off" placeholder="리뷰 내용 검색 (예: 계단, 주차, 친절)" aria-label="리뷰 검색">
+      <button class="search-clear" id="reviewClear" type="button" aria-label="검색어 지우기" hidden>×</button>
+    </div>
+    <div class="review-list" id="reviewList"></div>
+    <div class="review-more-wrap"><button class="btn review-more" id="reviewMore" type="button">더 보기</button></div>
+    <div class="empty-state" id="reviewEmpty" hidden><strong>검색 결과가 없습니다</strong>다른 검색어로 검색해 보세요.</div>
+  </section>
+
   <footer class="app-footer">
     출처: [원더 노트] v10 (2026-12-16) · 현장 확인 표시가 있는 항목은 확정 전 내용입니다.<br>
     시트 내용은 다음 열림 또는 ‘새로고침’ 시 반영됩니다.
@@ -517,6 +551,10 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
   <button class="bottom-tab" type="button" data-tab="flow">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
     하루의 흐름
+  </button>
+  <button class="bottom-tab" type="button" data-tab="review">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M9.5 8.5h2.5v2.5c0 1.2-.8 2-2.2 2.3"/><path d="M14.5 8.5H17v2.5c0 1.2-.8 2-2.2 2.3"/></svg>
+    리뷰
   </button>
 </nav>
 
@@ -557,6 +595,7 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
   var CONFIG = window.GOSU_CONFIG || {};
   var CACHE_KEY = 'gosu_field_cache_v1';
   var FLOW_KEY = 'gosu_field_flow_v1';
+  var REVIEW_PAGE = 40;
 
   function $(id){ return document.getElementById(id); }
   function clone(o){ try{ return JSON.parse(JSON.stringify(o)); }catch(e){ return o; } }
@@ -784,6 +823,20 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
     return out;
   }
 
+  function normalizeReviews(rows){
+    var objs = rowsToObjects(rows), out = [];
+    for(var i=0;i<objs.length;i++){
+      var o = objs[i];
+      var text = pick(o, ['리뷰내용','리뷰 내용','text','review']);
+      if(!text) continue;
+      var no = parseInt(pick(o, ['번호','no','id']), 10);
+      if(!isFinite(no) || no <= 0) no = i + 1;
+      out.push({ no: no, text: text });
+    }
+    out.sort(function(x,y){ return x.no - y.no; });
+    return out;
+  }
+
   /* =========================================================
      상태 · 캐시
      ========================================================= */
@@ -798,6 +851,8 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
     faqQuery: '',
     catType: 'all',
     catQuery: '',
+    reviewQuery: '',
+    reviewLimit: 40,
     modalIndex: 0,
     modalKo: false
   };
@@ -812,7 +867,8 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
       scripts: clone(DEFAULT_DATA.scripts || []),
       catalog: clone(DEFAULT_DATA.catalog || []),
       flow: clone(DEFAULT_DATA.flow || []),
-      notice: clone(DEFAULT_DATA.notice || [])
+      notice: clone(DEFAULT_DATA.notice || []),
+      reviews: clone(DEFAULT_DATA.reviews || [])
     };
   }
 
@@ -836,7 +892,8 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
           scripts: state.data.scripts,
           catalog: state.data.catalog,
           flow: state.data.flow,
-          notice: state.data.notice
+          notice: state.data.notice,
+          reviews: state.data.reviews
         }
       };
       localStorage.setItem(CACHE_KEY, JSON.stringify(payload));
@@ -847,7 +904,7 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
     var data = baseData();
     var cached = loadCache();
     if(cached && cached.data){
-      ['faq','scripts','catalog','flow'].forEach(function(k){
+      ['faq','scripts','catalog','flow','reviews'].forEach(function(k){
         if(Array.isArray(cached.data[k]) && cached.data[k].length) data[k] = cached.data[k];
       });
       if(Array.isArray(cached.data.notice)) data.notice = cached.data.notice;
@@ -866,7 +923,8 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
       scripts: {url: trimStr(CONFIG.SCRIPT), normalize: normalizeScripts, required: true},
       catalog: {url: trimStr(CONFIG.CATALOG), normalize: normalizeCatalog, required: true},
       flow: {url: trimStr(CONFIG.FLOW), normalize: normalizeFlow, required: true},
-      notice: {url: trimStr(CONFIG.NOTICE), normalize: normalizeNotice, required: false}
+      notice: {url: trimStr(CONFIG.NOTICE), normalize: normalizeNotice, required: false},
+      reviews: {url: trimStr(CONFIG.REVIEW), normalize: normalizeReviews, required: true}
     };
   }
   function hasAnyUrl(){
@@ -1020,7 +1078,7 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
   /* =========================================================
      탭 전환
      ========================================================= */
-  var TABS = ['faq','script','catalog','flow'];
+  var TABS = ['faq','script','catalog','flow','review'];
   function setTab(tab, updateHash){
     if(TABS.indexOf(tab) < 0) tab = 'faq';
     state.tab = tab;
@@ -1065,8 +1123,9 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
     var scN = (d.scripts || []).length;
     var catN = (d.catalog || []).length;
     var flowN = (d.flow || []).length;
+    var revN = (d.reviews || []).length;
     var el = $('dataCounts');
-    if(el) el.textContent = 'FAQ ' + faqN + ' · 스크립트 ' + scN + ' · 도감 ' + catN + ' · 흐름 ' + flowN;
+    if(el) el.textContent = 'FAQ ' + faqN + ' · 스크립트 ' + scN + ' · 도감 ' + catN + ' · 흐름 ' + flowN + ' · 리뷰 ' + revN;
     var sc = $('scriptCount'); if(sc) sc.textContent = scN + '건';
     var fc = $('flowCount'); if(fc) fc.textContent = flowN + '단계';
   }
@@ -1436,6 +1495,52 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
   }
 
   /* =========================================================
+     렌더: 리뷰 (익명)
+     ========================================================= */
+  function reviewIsPlaceholder(t){
+    return /^\((텍스트 없이 별점만 남긴 리뷰|사진 후기 — 텍스트 없음)/.test(String(t || '').trim());
+  }
+  function reviewMatches(it, q){
+    if(!q) return true;
+    var hay = norm(it.text);
+    var nq = norm(q);
+    if(hay.indexOf(nq) >= 0) return true;
+    var tokens = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    return tokens.length > 1 && tokens.every(function(t){ return hay.indexOf(norm(t)) >= 0; });
+  }
+  function renderReviews(){
+    var all = state.data.reviews || [];
+    var q = state.reviewQuery || '';
+    var filtered = all.filter(function(it){ return reviewMatches(it, q); });
+    var cnt = $('reviewCount');
+    if(cnt) cnt.textContent = q.trim() ? ('검색 결과 ' + filtered.length + '건 / 전체 ' + all.length + '건') : ('전체 ' + all.length + '건');
+    var box = $('reviewList'), empty = $('reviewEmpty'), more = $('reviewMore');
+    if(!filtered.length){
+      box.innerHTML = '';
+      if(empty){
+        empty.hidden = false;
+        var tt = empty.querySelector('strong');
+        if(tt) tt.textContent = q.trim() ? '검색 결과가 없습니다' : '리뷰 데이터가 없습니다';
+      }
+      if(more) more.hidden = true;
+      return;
+    }
+    if(empty) empty.hidden = true;
+    var shown = Math.min(state.reviewLimit || REVIEW_PAGE, filtered.length);
+    box.innerHTML = filtered.slice(0, shown).map(function(it){
+      var ph = reviewIsPlaceholder(it.text);
+      return '<article class="review-card' + (ph ? ' placeholder' : '') + '" data-no="' + esc(it.no) + '">' +
+        '<span class="review-no">' + esc(it.no) + '</span>' +
+        '<p class="review-text">' + esc(it.text) + '</p>' +
+      '</article>';
+    }).join('');
+    if(more){
+      more.hidden = filtered.length <= shown;
+      more.textContent = '더 보기 (남은 ' + (filtered.length - shown) + '건)';
+    }
+  }
+
+  /* =========================================================
      전체 렌더
      ========================================================= */
   function renderAll(){
@@ -1448,6 +1553,7 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
     renderCatalog();
     renderFlow();
     renderRules();
+    renderReviews();
     updateSyncStatus();
     // 현재 탭 패널만 표시
     setTab(state.tab, false);
@@ -1472,6 +1578,24 @@ main{max-width:940px;margin:0 auto;padding:16px 16px 8px}
       faqSearch.value = ''; state.faqQuery = ''; faqClear.hidden = true; faqSearch.focus(); renderFaqList();
     });
     $('faqList').addEventListener('click', onFaqListClick);
+
+    // reviews search
+    var reviewSearch = $('reviewSearch'), reviewClear = $('reviewClear');
+    if(reviewSearch){
+      reviewSearch.addEventListener('input', function(){
+        state.reviewQuery = reviewSearch.value || '';
+        state.reviewLimit = REVIEW_PAGE;
+        reviewClear.hidden = !state.reviewQuery;
+        renderReviews();
+      });
+      reviewClear.addEventListener('click', function(){
+        reviewSearch.value = ''; state.reviewQuery = ''; state.reviewLimit = REVIEW_PAGE; reviewClear.hidden = true; reviewSearch.focus(); renderReviews();
+      });
+      $('reviewMore').addEventListener('click', function(){
+        state.reviewLimit = (state.reviewLimit || REVIEW_PAGE) + REVIEW_PAGE;
+        renderReviews();
+      });
+    }
 
     // scripts
     var showKo = $('scriptShowKo'), groups = $('scriptGroups');
