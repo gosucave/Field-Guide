@@ -1642,7 +1642,7 @@ window.GOSU_DEFAULT_DATA = {
    "summary": "벽이나 천장에서 솜털·나뭇가지 모양으로 피어나는 결정입니다.",
    "feature": "광물이 녹아 있는 물이 벽이나 천장에서 스며 나오며 만듭니다. 무색투명하거나 흰색입니다. 영어로는 anthodite 또는 cave flower입니다.",
    "tip": "동굴산호와 생김새가 달라, 솜털·나뭇가지 모양이면 석화입니다.",
-   "image": "",
+   "image": "prod_anthodite.webp",
    "source": "Ⅴ-4, FAQ 48"
   },
   {
@@ -1752,7 +1752,7 @@ window.GOSU_DEFAULT_DATA = {
    "summary": "2025년 실태조사에서 확인된 옆새우류입니다.",
    "feature": "고수동굴의 4·5지역이 아시아동굴옆새우와 패충류 서식지로 기록되어 있습니다.",
    "tip": "2013년 조사 기록에도 옆새우류가 포함되어 있습니다.",
-   "image": "",
+   "image": "creature_asia_amphipod.webp",
    "source": "Ⅵ-5-1, Ⅵ-5-2"
   },
   {
@@ -1796,7 +1796,7 @@ window.GOSU_DEFAULT_DATA = {
    "summary": "동굴 안에서 기록되는 곤충입니다.",
    "feature": "삼거리(입구에서 약 180m)와 그 우측 지굴 중·하단(1지역)에서 등줄굴노래기와 함께 기록되었습니다. 2025년 실태조사에서도 확인되었습니다.",
    "tip": "이름은 '곱등이'가 아니라 '꼽등이'가 맞습니다.",
-   "image": "",
+   "image": "creature_cave_cricket.webp",
    "source": "Ⅵ-5-1, Ⅵ-5-2, Ⅵ-5-3"
   },
   {
@@ -1851,7 +1851,7 @@ window.GOSU_DEFAULT_DATA = {
    "summary": "2013년 조사와 2025년 실태조사에서 모두 기록된 노래기류입니다.",
    "feature": "삼거리 일대 노래기 서식지(2지역)에 노래기류가 기록되어 있습니다.",
    "tip": "",
-   "image": "",
+   "image": "creature_kimband.webp",
    "source": "Ⅵ-5-1, Ⅵ-5-3"
   },
   {
