@@ -1565,7 +1565,7 @@ window.GOSU_DEFAULT_DATA = {
    "summary": "바닥에서 위로 자라는 생성물입니다.",
    "feature": "천장에서 떨어진 물방울이 바닥에 튀면서 남긴 탄산칼슘이 쌓여 만들어집니다.",
    "tip": "신동 구간에서 석순 나이테·에그프라이 석순·코끼리 코 석순을 볼 수 있습니다.",
-   "image": "",
+   "image": "prod_stalagmite.webp",
    "source": "Ⅴ-4, Ⅲ-2-6②"
   },
   {
@@ -1609,7 +1609,7 @@ window.GOSU_DEFAULT_DATA = {
    "summary": "중력 방향을 거스르며 사방으로 자라는 생성물입니다.",
    "feature": "천장이나 종유석·석순 표면에서 뒤틀리거나 솜털처럼 불규칙하게 자랍니다. 공기 흐름이 거의 없는 곳에서 자랍니다.",
    "tip": "천지창조 구간의 돼지 꼬리 모양 종유석이 곡석입니다.",
-   "image": "",
+   "image": "prod_helictite.webp",
    "source": "Ⅴ-4, Ⅲ-2-4⑦"
   },
   {
@@ -1620,7 +1620,7 @@ window.GOSU_DEFAULT_DATA = {
    "summary": "천장에 방패 모양으로 매달린 생성물입니다.",
    "feature": "종유석과 함께 자라는 경우가 있습니다.",
    "tip": "사랑바위 주변 생성물 가운데 동굴 방패가 있습니다.",
-   "image": "",
+   "image": "prod_shield.webp",
    "source": "Ⅴ-4, Ⅲ-2-4⑥"
   },
   {
@@ -1631,7 +1631,7 @@ window.GOSU_DEFAULT_DATA = {
    "summary": "바위 표면에 콩알처럼 붙어 자라는 작은 돌기입니다.",
    "feature": "물이 직접 떨어지지 않는 곳에서 자랍니다. 영어로는 cave coral입니다.",
    "tip": "독수리바위 아래쪽에 석순·휴석소·동굴산호·동굴진주가 함께 발달해 있습니다.",
-   "image": "",
+   "image": "prod_coral.webp",
    "source": "Ⅴ-4, FAQ 48, Ⅲ-2-6①"
   },
   {
@@ -1664,7 +1664,7 @@ window.GOSU_DEFAULT_DATA = {
    "summary": "커튼처럼 자라는 종유석입니다.",
    "feature": "커튼에 베이컨 같은 띠가 보이면 베이컨시트라고 합니다. 중력에 약해 바닥으로 떨어진 흔적도 볼 수 있습니다.",
    "tip": "천지창조 좁은 문을 지나기 전 커튼 종유석에서 볼 수 있습니다.",
-   "image": "",
+   "image": "prod_curtain.webp",
    "source": "Ⅴ-4, Ⅲ-7, Ⅲ-2-4⑦"
   },
   {
